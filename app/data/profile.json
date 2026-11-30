@@ -153,6 +153,74 @@
   ],
   "events": [
     {
+      "name": "Space Hackathon with Vadarod",
+      "date": "2026-12-01",
+      "ended": "2026-12-03",
+      "place": "HTP Belarus",
+      "description": "Entered with the same five-person team that placed third at the Great Stone & Photoprint hackathon.",
+      "team": {
+        "size": 5,
+        "members": [
+          {
+            "name": "Jaraslau Kunin",
+            "role": "Team Lead, Product Owner, Fullstack Lead",
+            "url": "https://github.com/jaraslaukunin",
+            "lead": true
+          },
+          {
+            "name": "Egor Prozorovich",
+            "role": "Fullstack"
+          },
+          {
+            "name": "Nikita Philipchik",
+            "role": "Fullstack"
+          },
+          {
+            "name": "Kristina Gusar",
+            "role": "UI/UX"
+          },
+          {
+            "name": "Anna Ladutko",
+            "role": "QA, Techwriter, Pitcher"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Space Hackathon with Great Stone & Photoprint",
+      "date": "2026-11",
+      "place": "Great Stone Industrial Park",
+      "result": "3rd place · 1,000 BYN",
+      "description": "Built an app for picpac.by that lets customers order photo books.",
+      "team": {
+        "size": 5,
+        "members": [
+          {
+            "name": "Jaraslau Kunin",
+            "role": "Team Lead, Product Owner, Fullstack Lead",
+            "url": "https://github.com/jaraslaukunin",
+            "lead": true
+          },
+          {
+            "name": "Egor Prozorovich",
+            "role": "Fullstack"
+          },
+          {
+            "name": "Nikita Philipchik",
+            "role": "Fullstack"
+          },
+          {
+            "name": "Kristina Gusar",
+            "role": "UI/UX"
+          },
+          {
+            "name": "Anna Ladutko",
+            "role": "QA, Techwriter, Pitcher"
+          }
+        ]
+      }
+    },
+    {
       "name": "Space Hackathon with MTbank 4.0",
       "date": "2026-10",
       "place": "Minsk",

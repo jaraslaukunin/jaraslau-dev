@@ -40,6 +40,7 @@ useSeoMeta({
           </div>
 
           <span
+              v-if="course.status"
               class="rounded border border-zinc-700 px-2 py-1 text-[10px] uppercase tracking-wider text-zinc-400"
           >
             {{ course.status }}
@@ -61,11 +62,12 @@ useSeoMeta({
         </div>
 
         <div
+            v-if="course.year || (course.hours && course.hours !== '—') || course.url"
             class="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-zinc-800 pt-4 text-[11px] text-zinc-500"
         >
           <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
-            <span class="text-zinc-400">{{ course.year }}</span>
-            <span v-if="course.hours !== '—'">{{ course.hours }}</span>
+            <span v-if="course.year" class="text-zinc-400">{{ course.year }}</span>
+            <span v-if="course.hours && course.hours !== '—'">{{ course.hours }}</span>
           </div>
 
           <a

@@ -1,11 +1,33 @@
 [
   {
-    "title": "Courses & certificates — coming soon",
-    "platform": "todo",
-    "year": "2026",
-    "hours": "—",
-    "status": "in progress",
-    "description": "Placeholder entry — real courses and certificates will be added here later via npm run admin or by editing app/data/courses.json.",
-    "skills": []
+    "title": "Java Basic",
+    "platform": "Innowise",
+    "year": "July–September 2026",
+    "status": "completed",
+    "description": "An introductory course in Java programming.",
+    "skills": ["Java"]
+  },
+  {
+    "title": "English Intermediate B1",
+    "platform": "ulc.by",
+    "year": "May–August 2026",
+    "description": "An intermediate English course at CEFR level B1.",
+    "skills": ["English"]
+  },
+  {
+    "title": "Claude Code 101",
+    "platform": "Anthropic",
+    "status": "completed",
+    "description": "An introduction to working with Claude Code.",
+    "skills": ["Claude Code"],
+    "url": "https://academy.claude.com/verify/4ba29f0c1e2984a833680f1b42c11b99"
+  },
+  {
+    "title": "Claude 101",
+    "platform": "Anthropic",
+    "status": "completed",
+    "description": "An introduction to working with Claude.",
+    "skills": ["Claude"],
+    "url": "https://academy.claude.com/verify/9c76409d006332c97189861393fc6b69"
   }
 ]

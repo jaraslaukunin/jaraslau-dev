@@ -1,5 +1,40 @@
 [
   {
+    "slug": "vynsh",
+    "name": "vynsh",
+    "type": "system utility / CLI",
+    "description": "An open-source CLI and interactive terminal dashboard for finding what takes up disk space, cleaning up files, and monitoring system resources on macOS, Windows, and Linux.",
+    "stack": [
+      "Go"
+    ],
+    "status": "open source",
+    "year": "2026",
+    "role": "Developer",
+    "features": [
+      "Disk scans that surface large files and directories",
+      "Cleanup previews, confirmation, and an audit log",
+      "Duplicate detection by file contents and disk snapshots for tracking changes",
+      "Trash management with restore support",
+      "Terminal dashboard for CPU, memory, disk, network, and processes"
+    ],
+    "repo": "https://github.com/jaraslaukunin/vynsh",
+    "language": "Go",
+    "stars": 2,
+    "updated": "2026-11",
+    "team": {
+      "size": 1,
+      "members": [
+        {
+          "name": "Jaraslau Kunin",
+          "role": "Developer",
+          "url": "https://github.com/jaraslaukunin",
+          "lead": true
+        }
+      ]
+    },
+    "started": "2026-11"
+  },
+  {
     "slug": "trackly",
     "name": "Trackly",
     "type": "healthtech / desktop app",
